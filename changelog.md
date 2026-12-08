@@ -1,6 +1,9 @@
 # Changes made to the [SVWD scripts](https://github.com/SomeoneElseOSM/SomeoneElse-vector-web-display/blob/main/README.md).  
 See also the [changelog](https://github.com/SomeoneElseOSM/SomeoneElse-vector-web-display/blob/main/resources/changelog_svwd01.md) for the example display style here.
 
+## 08/12/2026
+Add new map style "svwd13", which is like "svwd01" but only shows lit roads.
+
 ## 20/06/2026
 svwd_create_sprite.sh now processes 128x128 images in the sprite, not 64x64
 

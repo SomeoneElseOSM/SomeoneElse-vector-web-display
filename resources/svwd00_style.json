@@ -11245,7 +11245,7 @@
 		               [ "!in", "edge", "ford" ],
                                [ "!=", "bridge", "yes" ],
                                [ "!=", "tunnel", true ],
-                               [ "==", "lit", "unknown" ] ],
+                               [ "==", "lit", "yes" ] ],
 	    "layout": { "line-cap": "round", "line-join": "round", "visibility": "visible" },
 	    "paint": {
 		"line-color": "#bbb",
@@ -19314,7 +19314,7 @@
 		                                "motorway_link" ],
                                [ "!=", "bridge", "yes" ],
                                [ "!=", "tunnel", true ],
-                               [ "==", "lit", "unknown" ] ],
+                               [ "==", "lit", "yes" ] ],
 	    "layout": { "line-cap": "round", "line-join": "round", "visibility": "visible" },
 	    "paint": {
 		"line-color": "#89a4cb",
@@ -19531,6 +19531,8 @@
 	{
 	    "id": "marker-oneway-15-s01",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd01",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "motorway", "motorway_link", "trunk", "trunk_link", 
                                                 "primary", "primary_link", "secondary", "secondary_link", 
@@ -19547,13 +19549,13 @@
 		"symbol-placement": "line",
 		"symbol-spacing": 240
 	    },
-	    "source": "someoneelse",
-            "target": "svwd01",
 	    "minzoom": 15
 	},
 	{
 	    "id": "trunkmarker-oneway-15-s08",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd08",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "secondary", "secondary_link", 
                                                 "primary", "primary_link", "trunk", "trunk_link" ],
@@ -19569,13 +19571,13 @@
 		"symbol-placement": "line",
 		"symbol-spacing": 240
 	    },
-	    "source": "someoneelse",
-            "target": "svwd08",
 	    "minzoom": 15
 	},
 	{
 	    "id": "marker-oneway-15-s08",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd08",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "tertiary", "tertiary_link",
                                                 "unclassified", "residential", "pedestrian", 
@@ -19590,13 +19592,61 @@
 		"symbol-placement": "line",
 		"symbol-spacing": 240
 	    },
+	    "minzoom": 15
+	},
+	{
+	    "id": "marker-oneway-15-s13",
+	    "type": "symbol",
 	    "source": "someoneelse",
-            "target": "svwd08",
+            "target": "svwd13",
+	    "source-layer": "transportation",
+	    "filter": [ "all", [ "in", "class", "motorway", "motorway_link", "trunk", "trunk_link", 
+                                                "primary", "primary_link", "secondary", "secondary_link", 
+                                                "tertiary", "tertiary_link",
+                                                "unclassified", "residential", "pedestrian", 
+                                                "service", "road", "driveway", "unpaved" ],
+                               [ "==", "oneway", "yes" ],
+                               [ "!=", "bridge", "yes" ],
+                               [ "==", "lit", "yes" ] ],
+	    "layout": {
+                "icon-image": "marker_oneway",
+		"icon-size": { "stops": [ [ 15, 0.25 ], 
+                                          [ 17, 0.25 ], 
+                                          [ 20, 0.75 ] ] },
+		"symbol-placement": "line",
+		"symbol-spacing": 240
+	    },
+	    "minzoom": 15
+	},
+	{
+	    "id": "marker-oneway-15-s14",
+	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd14",
+	    "source-layer": "transportation",
+	    "filter": [ "all", [ "in", "class", "motorway", "motorway_link", "trunk", "trunk_link", 
+                                                "primary", "primary_link", "secondary", "secondary_link", 
+                                                "tertiary", "tertiary_link",
+                                                "unclassified", "residential", "pedestrian", 
+                                                "service", "road", "driveway", "unpaved" ],
+                               [ "==", "oneway", "yes" ],
+                               [ "!=", "bridge", "yes" ],
+                               [ "==", "lit", "unknown" ] ],
+	    "layout": {
+                "icon-image": "marker_oneway",
+		"icon-size": { "stops": [ [ 15, 0.25 ], 
+                                          [ 17, 0.25 ], 
+                                          [ 20, 0.75 ] ] },
+		"symbol-placement": "line",
+		"symbol-spacing": 240
+	    },
 	    "minzoom": 15
 	},
 	{
 	    "id": "marker-onewayminusone-15-s01",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd01",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "motorway", "motorway_link", "trunk", "trunk_link", 
                                                 "primary", "primary_link", "secondary", "secondary_link", 
@@ -19613,13 +19663,13 @@
 		"symbol-placement": "line",
 		"symbol-spacing": 240
 	    },
-	    "source": "someoneelse",
-            "target": "svwd01",
 	    "minzoom": 15
 	},
 	{
 	    "id": "trunkmarker-onewayminusone-15-s08",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd08",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "secondary", "secondary_link", 
                                                 "primary", "primary_link", "trunk", "trunk_link" ],
@@ -19635,13 +19685,13 @@
 		"symbol-placement": "line",
 		"symbol-spacing": 240
 	    },
-	    "source": "someoneelse",
-            "target": "svwd08",
 	    "minzoom": 15
 	},
 	{
 	    "id": "marker-onewayminusone-15-s08",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd08",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "tertiary", "tertiary_link",
                                                 "unclassified", "residential", "pedestrian", 
@@ -19656,8 +19706,54 @@
 		"symbol-placement": "line",
 		"symbol-spacing": 240
 	    },
+	    "minzoom": 15
+	},
+	{
+	    "id": "marker-onewayminusone-15-s13",
+	    "type": "symbol",
 	    "source": "someoneelse",
-            "target": "svwd08",
+            "target": "svwd13",
+	    "source-layer": "transportation",
+	    "filter": [ "all", [ "in", "class", "motorway", "motorway_link", "trunk", "trunk_link", 
+                                                "primary", "primary_link", "secondary", "secondary_link", 
+                                                "tertiary", "tertiary_link",
+                                                "unclassified", "residential", "pedestrian", 
+                                                "service", "road", "driveway", "unpaved" ],
+                               [ "==", "oneway", "-1" ],
+                               [ "!=", "bridge", "yes" ],
+                               [ "==", "lit", "yes" ] ],
+	    "layout": {
+                "icon-image": "marker_onewayminusone",
+		"icon-size": { "stops": [ [ 15, 0.25 ], 
+                                          [ 17, 0.25 ], 
+                                          [ 20, 0.75 ] ] },
+		"symbol-placement": "line",
+		"symbol-spacing": 240
+	    },
+	    "minzoom": 15
+	},
+	{
+	    "id": "marker-onewayminusone-15-s14",
+	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd14",
+	    "source-layer": "transportation",
+	    "filter": [ "all", [ "in", "class", "motorway", "motorway_link", "trunk", "trunk_link", 
+                                                "primary", "primary_link", "secondary", "secondary_link", 
+                                                "tertiary", "tertiary_link",
+                                                "unclassified", "residential", "pedestrian", 
+                                                "service", "road", "driveway", "unpaved" ],
+                               [ "==", "oneway", "-1" ],
+                               [ "!=", "bridge", "yes" ],
+                               [ "==", "lit", "unknown" ] ],
+	    "layout": {
+                "icon-image": "marker_onewayminusone",
+		"icon-size": { "stops": [ [ 15, 0.25 ], 
+                                          [ 17, 0.25 ], 
+                                          [ 20, 0.75 ] ] },
+		"symbol-placement": "line",
+		"symbol-spacing": 240
+	    },
 	    "minzoom": 15
 	},
 	{
@@ -30292,7 +30388,7 @@
                                                 "service", "road", "driveway", "unpaved" ],
                                [ "==", "oneway", "yes" ],
                                [ "==", "bridge", "yes" ],
-                               [ "==", "lit", "yes" ] ],
+                               [ "==", "lit", "unknown" ] ],
 	    "layout": {
                 "icon-image": "marker_oneway",
 		"icon-size": { "stops": [ [ 15, 0.25 ], 
@@ -41007,6 +41103,8 @@
 	{
 	    "id": "label-path-bottom-12-13",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd13",
 	    "source-layer": "transportation",
 	    "filter": [ "all" [ "in", "class", "unpaved",
 			"gooducrwide",    "gooducrnarrow",         
@@ -41033,8 +41131,6 @@
                                           [ 15, 12 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd13",
 	    "paint": {
 		"icon-color": "#333344",
 		"text-color": "#333344",
@@ -41118,6 +41214,8 @@
 	{
 	    "id": "labellarge-street-centre-12-s13",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd13",
 	    "source-layer": "transportation",
 	    "filter": [ "all" [ "in", "class", "motorway", 
                                                "trunk", 
@@ -41136,8 +41234,6 @@
                                           [ 16, 20 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd13",
 	    "paint": {
 		"icon-color": "#333344",
 		"text-color": "#333344",
@@ -41209,6 +41305,8 @@
 	{
 	    "id": "labelsmall-street-centre-12-s13",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd13",
 	    "source-layer": "transportation",
 	    "filter": [ "all" [ "in", "class", "unclassified", 
                                                "residential", 
@@ -41229,8 +41327,6 @@
                                           [ 16, 14 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd13",
 	    "paint": {
 		"icon-color": "#333344",
 		"text-color": "#333344",
@@ -41358,6 +41454,8 @@
 	{
 	    "id": "label-shield-motorway-single-9-s01",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd01",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "motorway" ] ],
 	    "layout": {
@@ -41375,8 +41473,6 @@
                                           [ 11, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd01",
 	    "paint": {
 		"text-color": "white",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -41388,6 +41484,8 @@
 	{
 	    "id": "label-shield-motorway-single-9-s13",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd13",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "motorway" ],
                                [ "==", "lit", "yes" ] ],
@@ -41406,8 +41504,6 @@
                                           [ 11, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd13",
 	    "paint": {
 		"text-color": "white",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -41423,7 +41519,7 @@
             "target": "svwd14",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "motorway" ],
-                               [ "==", "lit", "yes" ] ],
+                               [ "==", "lit", "unknown" ] ],
 	    "layout": {
                 "icon-image": "shield_motorway_short",
 		"icon-text-fit": "both",
@@ -41481,6 +41577,8 @@
 	{
 	    "id": "label-shield-trunk-single-10-s13",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd13",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "trunk" ],
                                [ "has", "ref" ],
@@ -41500,8 +41598,6 @@
                                           [ 12, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd13",
 	    "paint": {
 		"text-color": "yellow",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -41545,6 +41641,8 @@
 	{
 	    "id": "label-shield-trunk-single-10-s08",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd08",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "trunk" ],
                                [ "in", "edge",  "sidewalk",
@@ -41565,8 +41663,6 @@
                                           [ 12, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd08",
 	    "paint": {
 		"text-color": "yellow",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -41578,6 +41674,8 @@
 	{
 	    "id": "label-shield-primary-single-11-s01",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd01",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "primary" ],
                                [ "has", "ref" ] ],
@@ -41596,8 +41694,6 @@
                                           [ 13, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd01",
 	    "paint": {
 		"text-color": "black",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -41609,6 +41705,8 @@
 	{
 	    "id": "label-shield-primary-single-11-s13",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd13",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "primary" ],
                                [ "has", "ref" ],
@@ -41628,8 +41726,6 @@
                                           [ 13, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd13",
 	    "paint": {
 		"text-color": "black",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -41673,6 +41769,8 @@
 	{
 	    "id": "label-shield-primary-single-11-s08",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd08",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "primary" ],
                                [ "in", "edge",  "sidewalk",
@@ -41693,8 +41791,6 @@
                                           [ 13, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd08",
 	    "paint": {
 		"text-color": "black",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -41706,6 +41802,8 @@
 	{
 	    "id": "label-shield-secondary-single-12-s01",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd01",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "secondary" ],
                                [ "has", "ref" ] ],
@@ -41724,8 +41822,6 @@
                                           [ 14, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd01",
 	    "paint": {
 		"text-color": "black",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -41737,6 +41833,8 @@
 	{
 	    "id": "label-shield-secondary-single-12-s13",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd13",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "secondary" ],
                                [ "has", "ref" ],
@@ -41756,8 +41854,6 @@
                                           [ 14, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd13",
 	    "paint": {
 		"text-color": "black",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -41801,6 +41897,8 @@
 	{
 	    "id": "label-shield-secondary-single-12-s08",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd08",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "secondary" ],
                                [ "in", "edge",  "sidewalk",
@@ -41821,8 +41919,6 @@
                                           [ 14, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd08",
 	    "paint": {
 		"text-color": "black",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -41834,6 +41930,8 @@
 	{
 	    "id": "label-shield-tertiary-single-13-0108",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd01,svwd08",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "tertiary" ],
                                [ "has", "ref" ] ],
@@ -41852,8 +41950,6 @@
                                           [ 15, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd01,svwd08",
 	    "paint": {
 		"text-color": "black",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -41865,6 +41961,8 @@
 	{
 	    "id": "label-shield-tertiary-single-13-13",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd13",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "tertiary" ],
                                [ "has", "ref" ],
@@ -41884,8 +41982,6 @@
                                           [ 15, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd13",
 	    "paint": {
 		"text-color": "black",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -41929,6 +42025,8 @@
 	{
 	    "id": "label-shield-unclassifiedresidentialunpaved-single-15-0108",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd01,svwd08",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "unclassified",
                                                 "residential",
@@ -41950,8 +42048,6 @@
                                           [ 17, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd01,svwd08",
 	    "paint": {
 		"text-color": "black",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -41963,6 +42059,8 @@
 	{
 	    "id": "label-shield-unclassifiedresidentialunpaved-single-15-13",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd13",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "unclassified",
                                                 "residential",
@@ -41985,8 +42083,6 @@
                                           [ 17, 10 ], 
                                           [ 20, 30 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd13",
 	    "paint": {
 		"text-color": "black",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
@@ -42033,6 +42129,8 @@
 	{
 	    "id": "label-shield-NT-15",
 	    "type": "symbol",
+	    "source": "someoneelse",
+            "target": "svwd01,svwd08,svwd13",
 	    "source-layer": "transportation",
 	    "filter": [ "all", [ "in", "class", "ldpnwn",
                                                 "ldpnhn" ],
@@ -42056,8 +42154,6 @@
                                           [ 17,  5 ], 
                                           [ 20, 15 ] ] }
 	    },
-	    "source": "someoneelse",
-            "target": "svwd01,svwd08,svwd13",
 	    "paint": {
 		"text-color": "black",
 		"text-halo-color": "rgba(255, 255, 255, 0.8)",
